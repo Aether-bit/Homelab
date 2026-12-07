@@ -4,7 +4,6 @@
 
 - **Exam:** AZ-900 — Microsoft Azure Fundamentals
 - **Status:** Passed (29 May 2026).
-- **Date:** Friday, 29 May 2026
 
 ### Exam format
 
