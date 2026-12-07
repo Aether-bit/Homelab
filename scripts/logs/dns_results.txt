@@ -1,9 +1,0 @@
-Ticket: NO-REF | DNS propagation check at: 2026-06-10 20:09:49
-
-Domain: google.com
-
-Google               (8.8.8.8) -> RESOLVED
-Cloudflare           (1.1.1.1) -> RESOLVED
-Quad9                (9.9.9.9) -> RESOLVED
-OpenDNS              (208.67.222.222) -> RESOLVED
-Quad9 Secondary      (149.112.112.112) -> RESOLVED

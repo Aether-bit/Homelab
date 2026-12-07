@@ -1,3 +1,0 @@
-Port check run at: 2026-06-10 18:31:03
-
-Google (8.8.8.8:53) - OPEN
