@@ -41,3 +41,4 @@ venv/
 # Local-only notes
 notes/private/
 scratch/
+scripts/logs/
