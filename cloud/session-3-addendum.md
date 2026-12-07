@@ -3,10 +3,8 @@
 ## Exam status
 
 - **Exam:** AZ-900 — Microsoft Azure Fundamentals
-- **Status:** Booked / pending
-- **Date:** Friday, 29 May 2026, 12:30 BST
-- **Location:** Verhoef Training, 11 Kingsmead Square, Bath BA1 2AB (in-person test centre)
-- **Cost:** £76.80 (£64 exam + £12.80 tax)
+- **Status:** Passed (29 May 2026).
+- **Date:** Friday, 29 May 2026
 
 ### Exam format
 
@@ -19,11 +17,6 @@
 
 - Scored **86%** on the official Microsoft practice assessment (target is 80%+) — already over the pass line.
 - Practice assessment was single-answer only; drag-and-drop and multiple-response formats not yet rehearsed.
-
-### Day-of checklist
-
-- Bring photo ID matching the name exactly: **Kieran David John Mott**.
-- Arrive early.
 
 ## Revision gaps — topics missed in the practice assessment
 
